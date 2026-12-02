@@ -9,7 +9,7 @@
       const d = api.data;
       d.kasus = d.kasus || {};
       root.appendChild(M.head('Level 2 · Orientasi Masalah', 'Detektif Lag', 'Pernahkah laptopmu terasa lambat saat menjalankan software tertentu? Apa penyebabnya?'));
-      const nr = M.nara(root, 'Tim developer kelas XI PPLG sedang kesulitan: komputer mereka sering <b>lag</b>. Tugasmu menjadi detektif: baca grafik <b>Task Manager</b>, lalu tentukan komponen penyebabnya.', 'kaget');
+      const nr = M.nara(root, 'Tim developer kelas X PPLG sedang kesulitan: komputer mereka sering <b>lag</b>. Tugasmu menjadi detektif: baca grafik <b>Task Manager</b>, lalu tentukan komponen penyebabnya.', 'kaget');
 
       const opts = [['sering', '😩', 'Sering sekali'], ['kadang', '🤔', 'Kadang-kadang'], ['tidak', '😎', 'Tidak pernah']];
       const ch = h('div', { class: 'choices cols-3' }, opts.map(([v, e, t]) => {

@@ -175,7 +175,7 @@
     host.appendChild(M.card('ℹ️', 'Catatan', h('ul', null,
       h('li', null, 'Harga komponen di simulator adalah harga ilustrasi; saat praktik, siswa melakukan riset harga daring sesuai modul.'),
       h('li', null, 'System requirement disederhanakan untuk belajar; minta siswa mengecek dokumentasi resmi versi terbaru.'),
-      h('li', null, 'Identitas mengikuti modul ajar (Fase F / XI PPLG). Teks CP pada dokumen ATP menyebut "akhir fase E"; mohon diselaraskan.'),
+      h('li', null, 'Sasaran: kelas X PPLG (Fase E), sesuai CP elemen Piranti dan Alat Bantu Pengembangan.'),
       h('li', null, 'Semua level terbuka; guru mengarahkan urutan Level 1–9 sesuai pertemuan.'))));
   }
 

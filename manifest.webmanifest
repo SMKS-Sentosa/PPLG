@@ -1,7 +1,7 @@
 {
   "name": "Spesifikasi Hardware · SMKS Sentosa",
   "short_name": "Spesifikasi HW",
-  "description": "Media pembelajaran interaktif Piranti dan Alat Bantu PPLG kelas XI: spesifikasi perangkat keras untuk pengembangan software dan gim.",
+  "description": "Media pembelajaran interaktif Piranti dan Alat Bantu PPLG kelas X: spesifikasi perangkat keras untuk pengembangan software dan gim.",
   "lang": "id",
   "start_url": "./index.html",
   "scope": "./",

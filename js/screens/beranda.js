@@ -29,7 +29,7 @@
 
       const p = S.profile || {};
       const nama = h('input', { class: 'input', id: 'fNama', autocomplete: 'name', placeholder: 'Nama lengkap', value: p.nama || '' });
-      const kelas = h('input', { class: 'input', id: 'fKelas', placeholder: 'Contoh: XI PPLG 1', value: p.kelas || '' });
+      const kelas = h('input', { class: 'input', id: 'fKelas', placeholder: 'Contoh: X PPLG 1', value: p.kelas || '' });
       const kel = h('select', { class: 'input', id: 'fKel' }, Array.from({ length: 8 }, (_, i) => h('option', { value: i + 1, selected: String(p.kelompok) === String(i + 1) ? true : null }, 'Kelompok ' + (i + 1))));
       const btn = h('button', { class: 'btn btn-primary btn-block' }, S.profile ? '💾 Simpan & lanjut' : '▶ Mulai belajar');
       root.appendChild(M.card('👤', 'Identitas Siswa',
@@ -40,7 +40,7 @@
       btn.onclick = () => {
         const n = nama.value.trim(), k = kelas.value.trim();
         if (n.length < 2) { M.mark(nama, false); nama.focus(); nr.say('Namamu belum diisi.', 'bingung', 'bad'); return; }
-        if (k.length < 2) { M.mark(kelas, false); kelas.focus(); nr.say('Kelasnya juga diisi ya, misalnya <b>XI PPLG 1</b>.', 'bingung', 'bad'); return; }
+        if (k.length < 2) { M.mark(kelas, false); kelas.focus(); nr.say('Kelasnya juga diisi ya, misalnya <b>X PPLG 1</b>.', 'bingung', 'bad'); return; }
         S.profile = { nama: n, kelas: k, kelompok: Number(kel.value) };
         M.mark(nama, true); M.mark(kelas, true);
         nr.say(`Senang berkenalan, <b>${n}</b>! Tekan <b>Lanjut →</b> untuk memulai.`, 'bangga', 'ok');

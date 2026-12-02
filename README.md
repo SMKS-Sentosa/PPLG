@@ -1,6 +1,6 @@
 # MPI Spesifikasi Hardware — SMKS Sentosa
 
-Media Pembelajaran Interaktif **Piranti dan Alat Bantu PPLG**, Kelas XI PPLG, **TP 4.1: Mengidentifikasi spesifikasi perangkat keras (hardware) yang dibutuhkan untuk pengembangan perangkat lunak/gim**.
+Media Pembelajaran Interaktif **Piranti dan Alat Bantu PPLG**, Kelas X PPLG, **TP 4.1: Mengidentifikasi spesifikasi perangkat keras (hardware) yang dibutuhkan untuk pengembangan perangkat lunak/gim**.
 ATP: Mengenal spesifikasi hardware pengembangan (12 JP). Disusun oleh Fajar Firdaus, S.T. Sumber materi: Modul Ajar Piranti dan Alat Bantu PPLG.
 
 - Tema "Papan Sirkuit (PCB)": hijau PCB, jalur emas, huruf Chakra Petch.
