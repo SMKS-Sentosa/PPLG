@@ -674,3 +674,10 @@ body {
 .okc { color: var(--ok); }
 .badc { color: var(--bad); }
 .jd-row .small { line-height: 1.5; }
+
+/* ---------- database Google Drive ---------- */
+.cloud-st { margin: 10px 0 0; padding: 8px 10px; border-radius: 10px; background: var(--surface-2); color: var(--muted); font-weight: 700; }
+.cloud-st.is-ok { background: var(--ok-soft, #DCFCE7); color: var(--ok, #15803D); }
+.cloud-st.is-wait { background: var(--warn-soft, #FEF3C7); color: #92400E; }
+.cloud-bar { display: inline-block; vertical-align: middle; width: 70px; height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; }
+.cloud-bar i { display: block; height: 100%; background: var(--primary); border-radius: 99px; }

@@ -257,6 +257,7 @@
       out.appendChild(M.card('📋', 'Daftar nilai', h('div', { class: 'scroll-x' }, tbl)));
     };
     bProc.onclick = parse;
+    if (M.cloudRekap) M.cloudRekap(host, out, ta, parse);
     bClr.onclick = () => { if (confirm('Hapus semua kode yang tersimpan di perangkat ini?')) { ta.value = ''; parse(); } };
     bCsv.onclick = () => {
       if (!rows.length) { M.toast('Proses kode terlebih dahulu'); return; }
