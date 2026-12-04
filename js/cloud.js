@@ -10,7 +10,7 @@
   /* ---------- pengaturan ---------- */
   const CFG = {
     // Alamat Web App Apps Script (diakhiri /exec). Kosong = fitur nonaktif.
-    url: '',
+    url: 'https://script.google.com/macros/s/AKfycbwEqOfsTaFDzQypfbRzGOq5_FiHdo5mDoSher2qaVmQW2WcP0-Rv4a8OvUijo2IEMtd/exec',
     // nama tab di Google Sheets (harus sama dengan daftar di Code.gs)
     mpi: 'PPLG',
     // label isian refleksi & LKPD yang ikut dikirim
