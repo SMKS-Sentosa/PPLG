@@ -599,7 +599,11 @@ body {
   .side-list .txt small { display: block; font-size: .7rem; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; }
   .side-list .st { width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; font-size: .7rem; flex: none; }
   .side-list .done .st { background: var(--ok); color: #fff; }
-  .side-guru { margin-top: auto; font-weight: 800; font-size: .85rem; color: var(--primary-dark); text-decoration: none; padding: 8px; border-radius: 10px; }
+  .side-list { flex: 1 1 auto; min-height: 0; overflow-y: auto; }
+  .side-foot { flex: none; margin-top: auto; display: grid; gap: 2px; padding-top: 8px; border-top: 1px dashed var(--line); }
+  .side-reset { font: inherit; font-weight: 800; font-size: .85rem; color: var(--muted); background: transparent; border: 0; text-align: left; padding: 8px; border-radius: 10px; cursor: pointer; }
+  .side-reset:hover { background: var(--surface-2); color: var(--bad, #DC2626); }
+  .side-guru { font-weight: 800; font-size: .85rem; color: var(--primary-dark); text-decoration: none; padding: 8px; border-radius: 10px; }
   .side-guru:hover { background: var(--surface-2); }
   #btnMenu { display: none; }
   #toast { left: calc(50% + var(--side) / 2); }

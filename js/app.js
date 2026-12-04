@@ -116,7 +116,9 @@ window.MPI = window.MPI || {};
           h('span', { class: 'ico' }, s.icon),
           h('span', { class: 'txt' }, h('small', null, i === 0 ? 'Mulai' : 'Level ' + i), s.title),
           h('span', { class: 'st', 'aria-label': S.done[s.id] ? 'selesai' : null }, S.done[s.id] ? '✓' : ''))))),
-      h('a', { class: 'side-guru', href: 'guru.html' }, '👩‍🏫 Mode Guru'));
+      h('div', { class: 'side-foot' },
+        h('button', { type: 'button', class: 'side-reset', onclick: M.resetProgress }, '🗑️ Mulai dari awal'),
+        h('a', { class: 'side-guru', href: 'guru.html' }, '👩‍🏫 Mode Guru')));
   }
   M.updateNav = updateNav;
 
@@ -149,15 +151,18 @@ window.MPI = window.MPI || {};
     requestAnimationFrame(() => { bg.classList.add('open'); dr.classList.add('open'); });
   }
 
+  /* hapus progres di perangkat ini, kembali ke 0% */
+  M.resetProgress = function () {
+    if (!confirm('Hapus semua progres belajar di perangkat ini dan mulai dari awal (0%)?')) return;
+    M.store.clear(); location.hash = ''; location.reload();
+  };
+
   /* menu tambahan di laci peta belajar */
   M.extraMenu = function (close) {
     const big = h('button', { class: 'btn btn-ghost btn-sm' }, document.body.classList.contains('big') ? 'A− Teks normal' : 'A+ Perbesar teks');
     big.onclick = () => { document.body.classList.toggle('big'); S.big = document.body.classList.contains('big'); M.save(); close(); };
     const reset = h('button', { class: 'btn btn-ghost btn-sm' }, '🗑️ Mulai dari awal');
-    reset.onclick = () => {
-      if (!confirm('Hapus semua progres belajar di perangkat ini dan mulai dari awal?')) return;
-      M.store.clear(); location.hash = ''; location.reload();
-    };
+    reset.onclick = M.resetProgress;
     return h('div', { style: { marginTop: '18px' } },
       h('h4', null, '⚙️ Pengaturan'),
       h('div', { class: 'row' }, big, M.speak ? M.ttsToggle() : null, reset),
